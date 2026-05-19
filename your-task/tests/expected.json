@@ -1,0 +1,58 @@
+{
+  "regional_summaries": {
+    "NA_EAST": {
+      "raw_rows": 50,
+      "unique_orders": 45,
+      "duplicates_removed": 5,
+      "total_revenue_usd": 12158.71
+    },
+    "NA_WEST": {
+      "raw_rows": 45,
+      "unique_orders": 42,
+      "duplicates_removed": 3,
+      "total_revenue_usd": 11218.07
+    },
+    "EUROPE": {
+      "raw_rows": 48,
+      "unique_orders": 48,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 12075.86
+    },
+    "UK": {
+      "raw_rows": 40,
+      "unique_orders": 40,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 5034.58
+    },
+    "APAC": {
+      "raw_rows": 51,
+      "unique_orders": 51,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 18475.12
+    },
+    "LATAM": {
+      "raw_rows": 37,
+      "unique_orders": 37,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 4525.01
+    },
+    "MIDDLE_EAST": {
+      "raw_rows": 34,
+      "unique_orders": 34,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 8626.83
+    },
+    "AFRICA": {
+      "raw_rows": 32,
+      "unique_orders": 32,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 7809.15
+    }
+  },
+  "reconciliation": {
+    "total_consolidated_orders": 329,
+    "global_total_revenue_usd": 79923.33,
+    "all_regions_present": true,
+    "cross_region_duplicate_ids_checked": 0
+  }
+}

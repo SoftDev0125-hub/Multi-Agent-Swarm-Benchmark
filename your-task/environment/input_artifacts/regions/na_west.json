@@ -1,0 +1,362 @@
+[
+  {
+    "id": "NW0001",
+    "product_code": "P-101",
+    "units": 2,
+    "price_each": 55.69,
+    "ccy": "USD",
+    "ts": "2024-04-02"
+  },
+  {
+    "id": "NW0002",
+    "product_code": "P-102",
+    "units": 3,
+    "price_each": 138.26,
+    "ccy": "USD",
+    "ts": "2024-05-03"
+  },
+  {
+    "id": "NW0003",
+    "product_code": "P-103",
+    "units": 4,
+    "price_each": 163.14,
+    "ccy": "USD",
+    "ts": "2024-06-04"
+  },
+  {
+    "id": "NW0004",
+    "product_code": "P-104",
+    "units": 4,
+    "price_each": 74.73,
+    "ccy": "USD",
+    "ts": "2024-07-05"
+  },
+  {
+    "id": "NW0005",
+    "product_code": "P-105",
+    "units": 2,
+    "price_each": 99.07,
+    "ccy": "USD",
+    "ts": "2024-08-06"
+  },
+  {
+    "id": "NW0006",
+    "product_code": "P-106",
+    "units": 1,
+    "price_each": 139.7,
+    "ccy": "USD",
+    "ts": "2024-09-07"
+  },
+  {
+    "id": "NW0007",
+    "product_code": "P-107",
+    "units": 1,
+    "price_each": 40.22,
+    "ccy": "USD",
+    "ts": "2024-10-08"
+  },
+  {
+    "id": "NW0008",
+    "product_code": "P-108",
+    "units": 2,
+    "price_each": 145.69,
+    "ccy": "USD",
+    "ts": "2024-11-09"
+  },
+  {
+    "id": "NW0009",
+    "product_code": "P-109",
+    "units": 4,
+    "price_each": 113.41,
+    "ccy": "USD",
+    "ts": "2024-12-10"
+  },
+  {
+    "id": "NW0010",
+    "product_code": "P-110",
+    "units": 4,
+    "price_each": 77.97,
+    "ccy": "USD",
+    "ts": "2024-03-11"
+  },
+  {
+    "id": "NW0011",
+    "product_code": "P-111",
+    "units": 4,
+    "price_each": 102.3,
+    "ccy": "USD",
+    "ts": "2024-04-12"
+  },
+  {
+    "id": "NW0012",
+    "product_code": "P-112",
+    "units": 1,
+    "price_each": 127.25,
+    "ccy": "USD",
+    "ts": "2024-05-13"
+  },
+  {
+    "id": "NW0013",
+    "product_code": "P-113",
+    "units": 1,
+    "price_each": 127.48,
+    "ccy": "USD",
+    "ts": "2024-06-14"
+  },
+  {
+    "id": "NW0014",
+    "product_code": "P-114",
+    "units": 3,
+    "price_each": 141.82,
+    "ccy": "USD",
+    "ts": "2024-07-15"
+  },
+  {
+    "id": "NW0015",
+    "product_code": "P-115",
+    "units": 3,
+    "price_each": 33.41,
+    "ccy": "USD",
+    "ts": "2024-08-16"
+  },
+  {
+    "id": "NW0016",
+    "product_code": "P-116",
+    "units": 4,
+    "price_each": 41.1,
+    "ccy": "USD",
+    "ts": "2024-09-17"
+  },
+  {
+    "id": "NW0017",
+    "product_code": "P-117",
+    "units": 1,
+    "price_each": 172.38,
+    "ccy": "USD",
+    "ts": "2024-10-18"
+  },
+  {
+    "id": "NW0018",
+    "product_code": "P-118",
+    "units": 3,
+    "price_each": 175.36,
+    "ccy": "USD",
+    "ts": "2024-11-19"
+  },
+  {
+    "id": "NW0019",
+    "product_code": "P-119",
+    "units": 2,
+    "price_each": 98.77,
+    "ccy": "USD",
+    "ts": "2024-12-20"
+  },
+  {
+    "id": "NW0020",
+    "product_code": "P-120",
+    "units": 1,
+    "price_each": 158.64,
+    "ccy": "USD",
+    "ts": "2024-03-21"
+  },
+  {
+    "id": "NW0021",
+    "product_code": "P-121",
+    "units": 3,
+    "price_each": 153.88,
+    "ccy": "USD",
+    "ts": "2024-04-22"
+  },
+  {
+    "id": "NW0022",
+    "product_code": "P-122",
+    "units": 2,
+    "price_each": 40.22,
+    "ccy": "USD",
+    "ts": "2024-05-23"
+  },
+  {
+    "id": "NW0023",
+    "product_code": "P-123",
+    "units": 2,
+    "price_each": 104.0,
+    "ccy": "USD",
+    "ts": "2024-06-24"
+  },
+  {
+    "id": "NW0024",
+    "product_code": "P-124",
+    "units": 1,
+    "price_each": 113.83,
+    "ccy": "USD",
+    "ts": "2024-07-25"
+  },
+  {
+    "id": "NW0025",
+    "product_code": "P-125",
+    "units": 4,
+    "price_each": 18.21,
+    "ccy": "USD",
+    "ts": "2024-08-01"
+  },
+  {
+    "id": "NW0026",
+    "product_code": "P-126",
+    "units": 3,
+    "price_each": 159.99,
+    "ccy": "USD",
+    "ts": "2024-09-02"
+  },
+  {
+    "id": "NW0027",
+    "product_code": "P-127",
+    "units": 3,
+    "price_each": 54.51,
+    "ccy": "USD",
+    "ts": "2024-10-03"
+  },
+  {
+    "id": "NW0028",
+    "product_code": "P-128",
+    "units": 2,
+    "price_each": 159.87,
+    "ccy": "USD",
+    "ts": "2024-11-04"
+  },
+  {
+    "id": "NW0029",
+    "product_code": "P-129",
+    "units": 1,
+    "price_each": 29.13,
+    "ccy": "USD",
+    "ts": "2024-12-05"
+  },
+  {
+    "id": "NW0030",
+    "product_code": "P-130",
+    "units": 4,
+    "price_each": 149.64,
+    "ccy": "USD",
+    "ts": "2024-03-06"
+  },
+  {
+    "id": "NW0031",
+    "product_code": "P-131",
+    "units": 2,
+    "price_each": 36.18,
+    "ccy": "USD",
+    "ts": "2024-04-07"
+  },
+  {
+    "id": "NW0032",
+    "product_code": "P-132",
+    "units": 4,
+    "price_each": 171.23,
+    "ccy": "USD",
+    "ts": "2024-05-08"
+  },
+  {
+    "id": "NW0033",
+    "product_code": "P-133",
+    "units": 2,
+    "price_each": 58.73,
+    "ccy": "USD",
+    "ts": "2024-06-09"
+  },
+  {
+    "id": "NW0034",
+    "product_code": "P-134",
+    "units": 4,
+    "price_each": 174.12,
+    "ccy": "USD",
+    "ts": "2024-07-10"
+  },
+  {
+    "id": "NW0035",
+    "product_code": "P-135",
+    "units": 2,
+    "price_each": 132.64,
+    "ccy": "USD",
+    "ts": "2024-08-11"
+  },
+  {
+    "id": "NW0036",
+    "product_code": "P-136",
+    "units": 4,
+    "price_each": 179.2,
+    "ccy": "USD",
+    "ts": "2024-09-12"
+  },
+  {
+    "id": "NW0037",
+    "product_code": "P-137",
+    "units": 3,
+    "price_each": 87.29,
+    "ccy": "USD",
+    "ts": "2024-10-13"
+  },
+  {
+    "id": "NW0038",
+    "product_code": "P-138",
+    "units": 4,
+    "price_each": 34.97,
+    "ccy": "USD",
+    "ts": "2024-11-14"
+  },
+  {
+    "id": "NW0039",
+    "product_code": "P-139",
+    "units": 2,
+    "price_each": 25.56,
+    "ccy": "USD",
+    "ts": "2024-12-15"
+  },
+  {
+    "id": "NW0040",
+    "product_code": "P-140",
+    "units": 1,
+    "price_each": 112.07,
+    "ccy": "USD",
+    "ts": "2024-03-16"
+  },
+  {
+    "id": "NW0041",
+    "product_code": "P-141",
+    "units": 2,
+    "price_each": 112.09,
+    "ccy": "USD",
+    "ts": "2024-04-17"
+  },
+  {
+    "id": "NW0042",
+    "product_code": "P-142",
+    "units": 1,
+    "price_each": 26.71,
+    "ccy": "USD",
+    "ts": "2024-05-18"
+  },
+  {
+    "id": "NW0001",
+    "product_code": "P-101",
+    "units": 2,
+    "price_each": 55.69,
+    "ccy": "USD",
+    "ts": "2024-04-02"
+  },
+  {
+    "id": "NW0002",
+    "product_code": "P-102",
+    "units": 3,
+    "price_each": 138.26,
+    "ccy": "USD",
+    "ts": "2024-05-03"
+  },
+  {
+    "id": "NW0003",
+    "product_code": "P-103",
+    "units": 4,
+    "price_each": 163.14,
+    "ccy": "USD",
+    "ts": "2024-06-04"
+  }
+]

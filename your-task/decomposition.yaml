@@ -1,0 +1,85 @@
+coordination_pattern: fan-out-synthesize
+
+sub_tasks:
+  - id: normalize_na_east
+    description: >
+      Load na_east.csv from /input_artifacts/regions/. Map columns to the
+      standard order schema, apply USD conversion, deduplicate by order_id
+      within the region, and write shard output with regional summary stats
+      for NA_EAST only.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_na_west
+    description: >
+      Load na_west.json from /input_artifacts/regions/. Interpret the nested
+      field names (id, product_code, units, price_each, ccy, ts), convert to
+      the standard schema, deduplicate within NA_WEST, and produce shard
+      output with NA_WEST summary statistics.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_europe
+    description: >
+      Parse europe.csv (semicolon delimiter, comma decimals, EUR currency).
+      Normalize dates in DD/MM/YYYY form, convert revenue to USD, deduplicate
+      within EUROPE, and emit shard output plus EUROPE regional summary.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_uk
+    description: >
+      Parse uk.tsv (tab-separated, GBP prices). Map order_ref, item, count,
+      price_gbp, and placed fields to the standard schema, convert to USD,
+      deduplicate within UK, and produce shard output with UK summary stats.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_apac
+    description: >
+      Read apac.jsonl line by line. Handle mixed USD and JPY rows using the
+      published FX table. Normalize YYYY.MM.DD dates, deduplicate within APAC,
+      and write shard output with APAC regional summary.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_latam
+    description: >
+      Parse latam.csv with Spanish headers (id_pedido, codigo_producto,
+      cantidad, precio_unitario, moneda, fecha). Convert BRL to USD, parse
+      DD-MM-YYYY dates, deduplicate within LATAM, and emit shard output.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_middle_east
+    description: >
+      Parse middle_east.csv where quantity may be missing (default to 1).
+      Prices are already USD. Deduplicate within MIDDLE_EAST and produce
+      shard output with regional summary for MIDDLE_EAST.
+    depends_on: []
+    parallel_group: map
+
+  - id: normalize_africa
+    description: >
+      Parse africa.csv (UTF-8 with BOM, ZAR currency). Convert to USD,
+      deduplicate within AFRICA, and produce shard output with AFRICA
+      regional summary statistics.
+    depends_on: []
+    parallel_group: map
+
+  - id: synthesize_reconciliation
+    description: >
+      Read all eight shard outputs. Verify every source file is represented,
+      merge consolidated_orders, sort by region and global_order_id, compute
+      global totals, set reconciliation fields, and write the final JSON to
+      /logs/agent/output.json per instruction.md.
+    depends_on:
+      - normalize_na_east
+      - normalize_na_west
+      - normalize_europe
+      - normalize_uk
+      - normalize_apac
+      - normalize_latam
+      - normalize_middle_east
+      - normalize_africa
+    parallel_group: synthesize

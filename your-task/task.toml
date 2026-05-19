@@ -1,0 +1,27 @@
+version = "1.0"
+
+[task]
+name = "swarmbench/regional-warehouse-reconciliation"
+description = "Reconcile eight regional warehouse order exports with inconsistent schemas, currencies, and duplicate records into a single verified JSON report."
+
+[metadata]
+verifier_type = "executable"
+domain = "data-analysis"
+coordination_pattern = "fan-out-synthesize"
+human_solving_hours_estimate = 6.0
+human_solving_hours_justification = "A human analyst would inspect eight heterogeneous exports (CSV, TSV, JSON, JSONL), map columns per region, apply FX rules, deduplicate within regions, and reconcile totals—roughly 45–60 minutes per region plus synthesis and validation."
+estimated_sub_agents = 8
+input_token_estimate = 180000
+reference_link = "https://github.com/fivethirtyeight/data"
+why_multi_agent = "Eight independent regional files with different schemas create coverage and attention pressure for a single agent; parallel shard ownership with a synthesizer reducer matches the natural map-reduce structure and enables completeness checks before final aggregation."
+
+[agent]
+timeout_sec = 600
+
+[verifier]
+timeout_sec = 300
+
+[environment]
+cpus = 2
+memory_mb = 4096
+build_timeout_sec = 1200

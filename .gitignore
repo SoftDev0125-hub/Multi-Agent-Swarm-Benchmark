@@ -1,0 +1,24 @@
+# Harbor framework clone (install separately)
+harbor/
+
+# Local oracle runs and dev artifacts
+your-task/execution_logs/
+your-task/logs_agent/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node / Python envs
+node_modules/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Temp staging
+swarmbench-submit*/
