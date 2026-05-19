@@ -1,14 +1,9 @@
-# Harbor framework clone (install separately)
-harbor/
-
-# Local oracle runs and dev artifacts
-your-task/execution_logs/
-your-task/logs_agent/
+# Python cache
 **/__pycache__/
 *.pyc
 *.pyo
 
-# Node / Python envs
+# Dependencies / virtualenvs (reinstall with npm install / uv sync)
 node_modules/
 .venv/
 venv/
@@ -18,7 +13,6 @@ venv/
 Thumbs.db
 *.swp
 .idea/
-.vscode/
 
 # Temp staging
 swarmbench-submit*/

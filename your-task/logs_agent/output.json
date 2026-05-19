@@ -1,0 +1,3042 @@
+{
+  "metadata": {
+    "sources_processed": [
+      "na_east.csv",
+      "na_west.json",
+      "europe.csv",
+      "uk.tsv",
+      "apac.jsonl",
+      "latam.csv",
+      "middle_east.csv",
+      "africa.csv"
+    ],
+    "normalization_version": "v1"
+  },
+  "regional_summaries": {
+    "NA_EAST": {
+      "source_file": "na_east.csv",
+      "raw_rows": 50,
+      "unique_orders": 45,
+      "duplicates_removed": 5,
+      "total_revenue_usd": 12158.71
+    },
+    "NA_WEST": {
+      "source_file": "na_west.json",
+      "raw_rows": 45,
+      "unique_orders": 42,
+      "duplicates_removed": 3,
+      "total_revenue_usd": 11218.07
+    },
+    "EUROPE": {
+      "source_file": "europe.csv",
+      "raw_rows": 48,
+      "unique_orders": 48,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 12075.86
+    },
+    "UK": {
+      "source_file": "uk.tsv",
+      "raw_rows": 40,
+      "unique_orders": 40,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 5034.58
+    },
+    "APAC": {
+      "source_file": "apac.jsonl",
+      "raw_rows": 51,
+      "unique_orders": 51,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 18475.12
+    },
+    "LATAM": {
+      "source_file": "latam.csv",
+      "raw_rows": 37,
+      "unique_orders": 37,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 4525.01
+    },
+    "MIDDLE_EAST": {
+      "source_file": "middle_east.csv",
+      "raw_rows": 34,
+      "unique_orders": 34,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 8626.83
+    },
+    "AFRICA": {
+      "source_file": "africa.csv",
+      "raw_rows": 32,
+      "unique_orders": 32,
+      "duplicates_removed": 0,
+      "total_revenue_usd": 7809.15
+    }
+  },
+  "consolidated_orders": [
+    {
+      "global_order_id": "AFRICA-AF-0001",
+      "region": "AFRICA",
+      "source_order_id": "AF-0001",
+      "sku": "Z-1",
+      "quantity": 1,
+      "revenue_usd": 118.47,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0002",
+      "region": "AFRICA",
+      "source_order_id": "AF-0002",
+      "sku": "Z-2",
+      "quantity": 3,
+      "revenue_usd": 165.23,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0003",
+      "region": "AFRICA",
+      "source_order_id": "AF-0003",
+      "sku": "Z-3",
+      "quantity": 3,
+      "revenue_usd": 453.62,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0004",
+      "region": "AFRICA",
+      "source_order_id": "AF-0004",
+      "sku": "Z-4",
+      "quantity": 3,
+      "revenue_usd": 359.92,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0005",
+      "region": "AFRICA",
+      "source_order_id": "AF-0005",
+      "sku": "Z-5",
+      "quantity": 1,
+      "revenue_usd": 155.52,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0006",
+      "region": "AFRICA",
+      "source_order_id": "AF-0006",
+      "sku": "Z-6",
+      "quantity": 3,
+      "revenue_usd": 459.15,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0007",
+      "region": "AFRICA",
+      "source_order_id": "AF-0007",
+      "sku": "Z-7",
+      "quantity": 2,
+      "revenue_usd": 215.39,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0008",
+      "region": "AFRICA",
+      "source_order_id": "AF-0008",
+      "sku": "Z-8",
+      "quantity": 3,
+      "revenue_usd": 234.78,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0009",
+      "region": "AFRICA",
+      "source_order_id": "AF-0009",
+      "sku": "Z-0",
+      "quantity": 3,
+      "revenue_usd": 385.59,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0010",
+      "region": "AFRICA",
+      "source_order_id": "AF-0010",
+      "sku": "Z-1",
+      "quantity": 1,
+      "revenue_usd": 165.2,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0011",
+      "region": "AFRICA",
+      "source_order_id": "AF-0011",
+      "sku": "Z-2",
+      "quantity": 2,
+      "revenue_usd": 60.31,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0012",
+      "region": "AFRICA",
+      "source_order_id": "AF-0012",
+      "sku": "Z-3",
+      "quantity": 2,
+      "revenue_usd": 252.72,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0013",
+      "region": "AFRICA",
+      "source_order_id": "AF-0013",
+      "sku": "Z-4",
+      "quantity": 2,
+      "revenue_usd": 278.75,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0014",
+      "region": "AFRICA",
+      "source_order_id": "AF-0014",
+      "sku": "Z-5",
+      "quantity": 2,
+      "revenue_usd": 85.94,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0015",
+      "region": "AFRICA",
+      "source_order_id": "AF-0015",
+      "sku": "Z-6",
+      "quantity": 3,
+      "revenue_usd": 558.7,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0016",
+      "region": "AFRICA",
+      "source_order_id": "AF-0016",
+      "sku": "Z-7",
+      "quantity": 2,
+      "revenue_usd": 245.58,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0017",
+      "region": "AFRICA",
+      "source_order_id": "AF-0017",
+      "sku": "Z-8",
+      "quantity": 3,
+      "revenue_usd": 454.79,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0018",
+      "region": "AFRICA",
+      "source_order_id": "AF-0018",
+      "sku": "Z-0",
+      "quantity": 2,
+      "revenue_usd": 180.11,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0019",
+      "region": "AFRICA",
+      "source_order_id": "AF-0019",
+      "sku": "Z-1",
+      "quantity": 3,
+      "revenue_usd": 355.6,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0020",
+      "region": "AFRICA",
+      "source_order_id": "AF-0020",
+      "sku": "Z-2",
+      "quantity": 2,
+      "revenue_usd": 331.17,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0021",
+      "region": "AFRICA",
+      "source_order_id": "AF-0021",
+      "sku": "Z-3",
+      "quantity": 1,
+      "revenue_usd": 61.63,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0022",
+      "region": "AFRICA",
+      "source_order_id": "AF-0022",
+      "sku": "Z-4",
+      "quantity": 2,
+      "revenue_usd": 110.52,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0023",
+      "region": "AFRICA",
+      "source_order_id": "AF-0023",
+      "sku": "Z-5",
+      "quantity": 2,
+      "revenue_usd": 228.85,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0024",
+      "region": "AFRICA",
+      "source_order_id": "AF-0024",
+      "sku": "Z-6",
+      "quantity": 3,
+      "revenue_usd": 239.36,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0025",
+      "region": "AFRICA",
+      "source_order_id": "AF-0025",
+      "sku": "Z-7",
+      "quantity": 1,
+      "revenue_usd": 100.72,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0026",
+      "region": "AFRICA",
+      "source_order_id": "AF-0026",
+      "sku": "Z-8",
+      "quantity": 2,
+      "revenue_usd": 88.01,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0027",
+      "region": "AFRICA",
+      "source_order_id": "AF-0027",
+      "sku": "Z-0",
+      "quantity": 1,
+      "revenue_usd": 75.4,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0028",
+      "region": "AFRICA",
+      "source_order_id": "AF-0028",
+      "sku": "Z-1",
+      "quantity": 2,
+      "revenue_usd": 145.54,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0029",
+      "region": "AFRICA",
+      "source_order_id": "AF-0029",
+      "sku": "Z-2",
+      "quantity": 3,
+      "revenue_usd": 414.8,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0030",
+      "region": "AFRICA",
+      "source_order_id": "AF-0030",
+      "sku": "Z-3",
+      "quantity": 2,
+      "revenue_usd": 223.75,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0031",
+      "region": "AFRICA",
+      "source_order_id": "AF-0031",
+      "sku": "Z-4",
+      "quantity": 3,
+      "revenue_usd": 549.22,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "AFRICA-AF-0032",
+      "region": "AFRICA",
+      "source_order_id": "AF-0032",
+      "sku": "Z-5",
+      "quantity": 1,
+      "revenue_usd": 54.81,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "APAC-AP-0001",
+      "region": "APAC",
+      "source_order_id": "AP-0001",
+      "sku": "A-001",
+      "quantity": 4,
+      "revenue_usd": 953.72,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "APAC-AP-0002",
+      "region": "APAC",
+      "source_order_id": "AP-0002",
+      "sku": "A-002",
+      "quantity": 2,
+      "revenue_usd": 585.34,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "APAC-AP-0003",
+      "region": "APAC",
+      "source_order_id": "AP-0003",
+      "sku": "A-003",
+      "quantity": 2,
+      "revenue_usd": 558.42,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "APAC-AP-0004",
+      "region": "APAC",
+      "source_order_id": "AP-0004",
+      "sku": "A-004",
+      "quantity": 2,
+      "revenue_usd": 524.18,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "APAC-AP-0005",
+      "region": "APAC",
+      "source_order_id": "AP-0005",
+      "sku": "A-005",
+      "quantity": 1,
+      "revenue_usd": 89.38,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "APAC-AP-0006",
+      "region": "APAC",
+      "source_order_id": "AP-0006",
+      "sku": "A-006",
+      "quantity": 3,
+      "revenue_usd": 210.66,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "APAC-AP-0007",
+      "region": "APAC",
+      "source_order_id": "AP-0007",
+      "sku": "A-007",
+      "quantity": 4,
+      "revenue_usd": 956.28,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "APAC-AP-0008",
+      "region": "APAC",
+      "source_order_id": "AP-0008",
+      "sku": "A-008",
+      "quantity": 2,
+      "revenue_usd": 489.26,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "APAC-AP-0009",
+      "region": "APAC",
+      "source_order_id": "AP-0009",
+      "sku": "A-009",
+      "quantity": 1,
+      "revenue_usd": 94.71,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "APAC-AP-0010",
+      "region": "APAC",
+      "source_order_id": "AP-0010",
+      "sku": "A-010",
+      "quantity": 1,
+      "revenue_usd": 42.59,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "APAC-AP-0011",
+      "region": "APAC",
+      "source_order_id": "AP-0011",
+      "sku": "A-011",
+      "quantity": 2,
+      "revenue_usd": 520.82,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "APAC-AP-0012",
+      "region": "APAC",
+      "source_order_id": "AP-0012",
+      "sku": "A-012",
+      "quantity": 4,
+      "revenue_usd": 303.52,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "APAC-AP-0013",
+      "region": "APAC",
+      "source_order_id": "AP-0013",
+      "sku": "A-013",
+      "quantity": 2,
+      "revenue_usd": 235.8,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "APAC-AP-0014",
+      "region": "APAC",
+      "source_order_id": "AP-0014",
+      "sku": "A-014",
+      "quantity": 2,
+      "revenue_usd": 164.84,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "APAC-AP-0015",
+      "region": "APAC",
+      "source_order_id": "AP-0015",
+      "sku": "A-015",
+      "quantity": 3,
+      "revenue_usd": 132.24,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "APAC-AP-0016",
+      "region": "APAC",
+      "source_order_id": "AP-0016",
+      "sku": "A-016",
+      "quantity": 3,
+      "revenue_usd": 786.06,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "APAC-AP-0017",
+      "region": "APAC",
+      "source_order_id": "AP-0017",
+      "sku": "A-017",
+      "quantity": 4,
+      "revenue_usd": 473.28,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "APAC-AP-0018",
+      "region": "APAC",
+      "source_order_id": "AP-0018",
+      "sku": "A-000",
+      "quantity": 3,
+      "revenue_usd": 630.81,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "APAC-AP-0019",
+      "region": "APAC",
+      "source_order_id": "AP-0019",
+      "sku": "A-001",
+      "quantity": 1,
+      "revenue_usd": 282.99,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "APAC-AP-0020",
+      "region": "APAC",
+      "source_order_id": "AP-0020",
+      "sku": "A-002",
+      "quantity": 3,
+      "revenue_usd": 266.91,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "APAC-AP-0021",
+      "region": "APAC",
+      "source_order_id": "AP-0021",
+      "sku": "A-003",
+      "quantity": 3,
+      "revenue_usd": 210.0,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "APAC-AP-0022",
+      "region": "APAC",
+      "source_order_id": "AP-0022",
+      "sku": "A-004",
+      "quantity": 4,
+      "revenue_usd": 122.84,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "APAC-AP-0023",
+      "region": "APAC",
+      "source_order_id": "AP-0023",
+      "sku": "A-005",
+      "quantity": 3,
+      "revenue_usd": 350.37,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "APAC-AP-0024",
+      "region": "APAC",
+      "source_order_id": "AP-0024",
+      "sku": "A-006",
+      "quantity": 1,
+      "revenue_usd": 142.19,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "APAC-AP-0025",
+      "region": "APAC",
+      "source_order_id": "AP-0025",
+      "sku": "A-007",
+      "quantity": 2,
+      "revenue_usd": 85.67,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "APAC-AP-0026",
+      "region": "APAC",
+      "source_order_id": "AP-0026",
+      "sku": "A-008",
+      "quantity": 4,
+      "revenue_usd": 365.28,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "APAC-AP-0027",
+      "region": "APAC",
+      "source_order_id": "AP-0027",
+      "sku": "A-009",
+      "quantity": 2,
+      "revenue_usd": 40.94,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "APAC-AP-0028",
+      "region": "APAC",
+      "source_order_id": "AP-0028",
+      "sku": "A-010",
+      "quantity": 1,
+      "revenue_usd": 121.98,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "APAC-AP-0029",
+      "region": "APAC",
+      "source_order_id": "AP-0029",
+      "sku": "A-011",
+      "quantity": 3,
+      "revenue_usd": 857.04,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "APAC-AP-0030",
+      "region": "APAC",
+      "source_order_id": "AP-0030",
+      "sku": "A-012",
+      "quantity": 1,
+      "revenue_usd": 65.15,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "APAC-AP-0031",
+      "region": "APAC",
+      "source_order_id": "AP-0031",
+      "sku": "A-013",
+      "quantity": 3,
+      "revenue_usd": 664.59,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "APAC-AP-0032",
+      "region": "APAC",
+      "source_order_id": "AP-0032",
+      "sku": "A-014",
+      "quantity": 4,
+      "revenue_usd": 647.96,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "APAC-AP-0033",
+      "region": "APAC",
+      "source_order_id": "AP-0033",
+      "sku": "A-015",
+      "quantity": 3,
+      "revenue_usd": 333.99,
+      "order_date_iso": "2024-10-06"
+    },
+    {
+      "global_order_id": "APAC-AP-0034",
+      "region": "APAC",
+      "source_order_id": "AP-0034",
+      "sku": "A-016",
+      "quantity": 2,
+      "revenue_usd": 350.48,
+      "order_date_iso": "2024-11-07"
+    },
+    {
+      "global_order_id": "APAC-AP-0035",
+      "region": "APAC",
+      "source_order_id": "AP-0035",
+      "sku": "A-017",
+      "quantity": 4,
+      "revenue_usd": 184.54,
+      "order_date_iso": "2024-12-08"
+    },
+    {
+      "global_order_id": "APAC-AP-0036",
+      "region": "APAC",
+      "source_order_id": "AP-0036",
+      "sku": "A-000",
+      "quantity": 2,
+      "revenue_usd": 419.3,
+      "order_date_iso": "2024-01-09"
+    },
+    {
+      "global_order_id": "APAC-AP-0037",
+      "region": "APAC",
+      "source_order_id": "AP-0037",
+      "sku": "A-001",
+      "quantity": 3,
+      "revenue_usd": 577.02,
+      "order_date_iso": "2024-02-10"
+    },
+    {
+      "global_order_id": "APAC-AP-0038",
+      "region": "APAC",
+      "source_order_id": "AP-0038",
+      "sku": "A-002",
+      "quantity": 1,
+      "revenue_usd": 133.7,
+      "order_date_iso": "2024-03-11"
+    },
+    {
+      "global_order_id": "APAC-AP-0039",
+      "region": "APAC",
+      "source_order_id": "AP-0039",
+      "sku": "A-003",
+      "quantity": 2,
+      "revenue_usd": 210.16,
+      "order_date_iso": "2024-04-12"
+    },
+    {
+      "global_order_id": "APAC-AP-0040",
+      "region": "APAC",
+      "source_order_id": "AP-0040",
+      "sku": "A-004",
+      "quantity": 3,
+      "revenue_usd": 141.06,
+      "order_date_iso": "2024-05-13"
+    },
+    {
+      "global_order_id": "APAC-AP-0041",
+      "region": "APAC",
+      "source_order_id": "AP-0041",
+      "sku": "A-005",
+      "quantity": 4,
+      "revenue_usd": 600.8,
+      "order_date_iso": "2024-06-14"
+    },
+    {
+      "global_order_id": "APAC-AP-0042",
+      "region": "APAC",
+      "source_order_id": "AP-0042",
+      "sku": "A-006",
+      "quantity": 4,
+      "revenue_usd": 836.72,
+      "order_date_iso": "2024-07-15"
+    },
+    {
+      "global_order_id": "APAC-AP-0043",
+      "region": "APAC",
+      "source_order_id": "AP-0043",
+      "sku": "A-007",
+      "quantity": 2,
+      "revenue_usd": 484.5,
+      "order_date_iso": "2024-08-16"
+    },
+    {
+      "global_order_id": "APAC-AP-0044",
+      "region": "APAC",
+      "source_order_id": "AP-0044",
+      "sku": "A-008",
+      "quantity": 3,
+      "revenue_usd": 613.44,
+      "order_date_iso": "2024-09-17"
+    },
+    {
+      "global_order_id": "APAC-AP-0045",
+      "region": "APAC",
+      "source_order_id": "AP-0045",
+      "sku": "A-009",
+      "quantity": 3,
+      "revenue_usd": 165.14,
+      "order_date_iso": "2024-10-18"
+    },
+    {
+      "global_order_id": "APAC-AP-0046",
+      "region": "APAC",
+      "source_order_id": "AP-0046",
+      "sku": "A-010",
+      "quantity": 2,
+      "revenue_usd": 92.3,
+      "order_date_iso": "2024-11-19"
+    },
+    {
+      "global_order_id": "APAC-AP-0047",
+      "region": "APAC",
+      "source_order_id": "AP-0047",
+      "sku": "A-011",
+      "quantity": 2,
+      "revenue_usd": 416.76,
+      "order_date_iso": "2024-12-20"
+    },
+    {
+      "global_order_id": "APAC-AP-0048",
+      "region": "APAC",
+      "source_order_id": "AP-0048",
+      "sku": "A-012",
+      "quantity": 2,
+      "revenue_usd": 491.68,
+      "order_date_iso": "2024-01-21"
+    },
+    {
+      "global_order_id": "APAC-AP-0049",
+      "region": "APAC",
+      "source_order_id": "AP-0049",
+      "sku": "A-013",
+      "quantity": 2,
+      "revenue_usd": 53.68,
+      "order_date_iso": "2024-02-22"
+    },
+    {
+      "global_order_id": "APAC-AP-0050",
+      "region": "APAC",
+      "source_order_id": "AP-0050",
+      "sku": "A-014",
+      "quantity": 1,
+      "revenue_usd": 98.99,
+      "order_date_iso": "2024-03-23"
+    },
+    {
+      "global_order_id": "APAC-AP-0051",
+      "region": "APAC",
+      "source_order_id": "AP-0051",
+      "sku": "A-015",
+      "quantity": 2,
+      "revenue_usd": 295.04,
+      "order_date_iso": "2024-04-24"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0001",
+      "region": "EUROPE",
+      "source_order_id": "EU-0001",
+      "sku": "SKU-E001",
+      "quantity": 2,
+      "revenue_usd": 210.86,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0002",
+      "region": "EUROPE",
+      "source_order_id": "EU-0002",
+      "sku": "SKU-E002",
+      "quantity": 1,
+      "revenue_usd": 18.98,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0003",
+      "region": "EUROPE",
+      "source_order_id": "EU-0003",
+      "sku": "SKU-E003",
+      "quantity": 1,
+      "revenue_usd": 140.48,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0004",
+      "region": "EUROPE",
+      "source_order_id": "EU-0004",
+      "sku": "SKU-E004",
+      "quantity": 3,
+      "revenue_usd": 262.47,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0005",
+      "region": "EUROPE",
+      "source_order_id": "EU-0005",
+      "sku": "SKU-E005",
+      "quantity": 2,
+      "revenue_usd": 222.46,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0006",
+      "region": "EUROPE",
+      "source_order_id": "EU-0006",
+      "sku": "SKU-E006",
+      "quantity": 6,
+      "revenue_usd": 548.01,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0007",
+      "region": "EUROPE",
+      "source_order_id": "EU-0007",
+      "sku": "SKU-E007",
+      "quantity": 5,
+      "revenue_usd": 760.54,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0008",
+      "region": "EUROPE",
+      "source_order_id": "EU-0008",
+      "sku": "SKU-E008",
+      "quantity": 2,
+      "revenue_usd": 194.01,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0009",
+      "region": "EUROPE",
+      "source_order_id": "EU-0009",
+      "sku": "SKU-E009",
+      "quantity": 4,
+      "revenue_usd": 515.89,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0010",
+      "region": "EUROPE",
+      "source_order_id": "EU-0010",
+      "sku": "SKU-E010",
+      "quantity": 1,
+      "revenue_usd": 37.84,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0011",
+      "region": "EUROPE",
+      "source_order_id": "EU-0011",
+      "sku": "SKU-E011",
+      "quantity": 3,
+      "revenue_usd": 329.12,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0012",
+      "region": "EUROPE",
+      "source_order_id": "EU-0012",
+      "sku": "SKU-E012",
+      "quantity": 4,
+      "revenue_usd": 294.41,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0013",
+      "region": "EUROPE",
+      "source_order_id": "EU-0013",
+      "sku": "SKU-E013",
+      "quantity": 1,
+      "revenue_usd": 141.11,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0014",
+      "region": "EUROPE",
+      "source_order_id": "EU-0014",
+      "sku": "SKU-E014",
+      "quantity": 6,
+      "revenue_usd": 671.46,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0015",
+      "region": "EUROPE",
+      "source_order_id": "EU-0015",
+      "sku": "SKU-E000",
+      "quantity": 4,
+      "revenue_usd": 94.95,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0016",
+      "region": "EUROPE",
+      "source_order_id": "EU-0016",
+      "sku": "SKU-E001",
+      "quantity": 1,
+      "revenue_usd": 120.32,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0017",
+      "region": "EUROPE",
+      "source_order_id": "EU-0017",
+      "sku": "SKU-E002",
+      "quantity": 2,
+      "revenue_usd": 93.55,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0018",
+      "region": "EUROPE",
+      "source_order_id": "EU-0018",
+      "sku": "SKU-E003",
+      "quantity": 2,
+      "revenue_usd": 181.76,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0019",
+      "region": "EUROPE",
+      "source_order_id": "EU-0019",
+      "sku": "SKU-E004",
+      "quantity": 3,
+      "revenue_usd": 220.03,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0020",
+      "region": "EUROPE",
+      "source_order_id": "EU-0020",
+      "sku": "SKU-E005",
+      "quantity": 1,
+      "revenue_usd": 79.59,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0021",
+      "region": "EUROPE",
+      "source_order_id": "EU-0021",
+      "sku": "SKU-E006",
+      "quantity": 5,
+      "revenue_usd": 382.97,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0022",
+      "region": "EUROPE",
+      "source_order_id": "EU-0022",
+      "sku": "SKU-E007",
+      "quantity": 6,
+      "revenue_usd": 141.91,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0023",
+      "region": "EUROPE",
+      "source_order_id": "EU-0023",
+      "sku": "SKU-E008",
+      "quantity": 1,
+      "revenue_usd": 161.89,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0024",
+      "region": "EUROPE",
+      "source_order_id": "EU-0024",
+      "sku": "SKU-E009",
+      "quantity": 2,
+      "revenue_usd": 314.5,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0025",
+      "region": "EUROPE",
+      "source_order_id": "EU-0025",
+      "sku": "SKU-E010",
+      "quantity": 4,
+      "revenue_usd": 136.6,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0026",
+      "region": "EUROPE",
+      "source_order_id": "EU-0026",
+      "sku": "SKU-E011",
+      "quantity": 4,
+      "revenue_usd": 329.83,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0027",
+      "region": "EUROPE",
+      "source_order_id": "EU-0027",
+      "sku": "SKU-E012",
+      "quantity": 2,
+      "revenue_usd": 294.08,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0028",
+      "region": "EUROPE",
+      "source_order_id": "EU-0028",
+      "sku": "SKU-E013",
+      "quantity": 4,
+      "revenue_usd": 267.02,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0029",
+      "region": "EUROPE",
+      "source_order_id": "EU-0029",
+      "sku": "SKU-E014",
+      "quantity": 4,
+      "revenue_usd": 197.25,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0030",
+      "region": "EUROPE",
+      "source_order_id": "EU-0030",
+      "sku": "SKU-E000",
+      "quantity": 6,
+      "revenue_usd": 314.34,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0031",
+      "region": "EUROPE",
+      "source_order_id": "EU-0031",
+      "sku": "SKU-E001",
+      "quantity": 5,
+      "revenue_usd": 777.28,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0032",
+      "region": "EUROPE",
+      "source_order_id": "EU-0032",
+      "sku": "SKU-E002",
+      "quantity": 4,
+      "revenue_usd": 440.6,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0033",
+      "region": "EUROPE",
+      "source_order_id": "EU-0033",
+      "sku": "SKU-E003",
+      "quantity": 3,
+      "revenue_usd": 97.14,
+      "order_date_iso": "2024-10-06"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0034",
+      "region": "EUROPE",
+      "source_order_id": "EU-0034",
+      "sku": "SKU-E004",
+      "quantity": 1,
+      "revenue_usd": 42.02,
+      "order_date_iso": "2024-11-07"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0035",
+      "region": "EUROPE",
+      "source_order_id": "EU-0035",
+      "sku": "SKU-E005",
+      "quantity": 5,
+      "revenue_usd": 487.3,
+      "order_date_iso": "2024-12-08"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0036",
+      "region": "EUROPE",
+      "source_order_id": "EU-0036",
+      "sku": "SKU-E006",
+      "quantity": 3,
+      "revenue_usd": 53.98,
+      "order_date_iso": "2024-01-09"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0037",
+      "region": "EUROPE",
+      "source_order_id": "EU-0037",
+      "sku": "SKU-E007",
+      "quantity": 5,
+      "revenue_usd": 87.05,
+      "order_date_iso": "2024-02-10"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0038",
+      "region": "EUROPE",
+      "source_order_id": "EU-0038",
+      "sku": "SKU-E008",
+      "quantity": 5,
+      "revenue_usd": 408.78,
+      "order_date_iso": "2024-03-11"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0039",
+      "region": "EUROPE",
+      "source_order_id": "EU-0039",
+      "sku": "SKU-E009",
+      "quantity": 5,
+      "revenue_usd": 163.94,
+      "order_date_iso": "2024-04-12"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0040",
+      "region": "EUROPE",
+      "source_order_id": "EU-0040",
+      "sku": "SKU-E010",
+      "quantity": 2,
+      "revenue_usd": 41.86,
+      "order_date_iso": "2024-05-13"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0041",
+      "region": "EUROPE",
+      "source_order_id": "EU-0041",
+      "sku": "SKU-E011",
+      "quantity": 1,
+      "revenue_usd": 19.15,
+      "order_date_iso": "2024-06-14"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0042",
+      "region": "EUROPE",
+      "source_order_id": "EU-0042",
+      "sku": "SKU-E012",
+      "quantity": 2,
+      "revenue_usd": 224.38,
+      "order_date_iso": "2024-07-15"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0043",
+      "region": "EUROPE",
+      "source_order_id": "EU-0043",
+      "sku": "SKU-E013",
+      "quantity": 5,
+      "revenue_usd": 352.84,
+      "order_date_iso": "2024-08-16"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0044",
+      "region": "EUROPE",
+      "source_order_id": "EU-0044",
+      "sku": "SKU-E014",
+      "quantity": 5,
+      "revenue_usd": 231.98,
+      "order_date_iso": "2024-09-17"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0045",
+      "region": "EUROPE",
+      "source_order_id": "EU-0045",
+      "sku": "SKU-E000",
+      "quantity": 1,
+      "revenue_usd": 14.73,
+      "order_date_iso": "2024-10-18"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0046",
+      "region": "EUROPE",
+      "source_order_id": "EU-0046",
+      "sku": "SKU-E001",
+      "quantity": 5,
+      "revenue_usd": 364.66,
+      "order_date_iso": "2024-11-19"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0047",
+      "region": "EUROPE",
+      "source_order_id": "EU-0047",
+      "sku": "SKU-E002",
+      "quantity": 3,
+      "revenue_usd": 285.96,
+      "order_date_iso": "2024-12-20"
+    },
+    {
+      "global_order_id": "EUROPE-EU-0048",
+      "region": "EUROPE",
+      "source_order_id": "EU-0048",
+      "sku": "SKU-E003",
+      "quantity": 2,
+      "revenue_usd": 303.98,
+      "order_date_iso": "2024-01-21"
+    },
+    {
+      "global_order_id": "LATAM-LA-0001",
+      "region": "LATAM",
+      "source_order_id": "LA-0001",
+      "sku": "L-1",
+      "quantity": 4,
+      "revenue_usd": 153.3,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "LATAM-LA-0002",
+      "region": "LATAM",
+      "source_order_id": "LA-0002",
+      "sku": "L-2",
+      "quantity": 2,
+      "revenue_usd": 30.46,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "LATAM-LA-0003",
+      "region": "LATAM",
+      "source_order_id": "LA-0003",
+      "sku": "L-3",
+      "quantity": 1,
+      "revenue_usd": 64.85,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "LATAM-LA-0004",
+      "region": "LATAM",
+      "source_order_id": "LA-0004",
+      "sku": "L-4",
+      "quantity": 1,
+      "revenue_usd": 57.24,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "LATAM-LA-0005",
+      "region": "LATAM",
+      "source_order_id": "LA-0005",
+      "sku": "L-5",
+      "quantity": 2,
+      "revenue_usd": 34.23,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "LATAM-LA-0006",
+      "region": "LATAM",
+      "source_order_id": "LA-0006",
+      "sku": "L-6",
+      "quantity": 5,
+      "revenue_usd": 181.69,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "LATAM-LA-0007",
+      "region": "LATAM",
+      "source_order_id": "LA-0007",
+      "sku": "L-7",
+      "quantity": 5,
+      "revenue_usd": 109.98,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "LATAM-LA-0008",
+      "region": "LATAM",
+      "source_order_id": "LA-0008",
+      "sku": "L-8",
+      "quantity": 1,
+      "revenue_usd": 35.8,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "LATAM-LA-0009",
+      "region": "LATAM",
+      "source_order_id": "LA-0009",
+      "sku": "L-9",
+      "quantity": 4,
+      "revenue_usd": 199.44,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "LATAM-LA-0010",
+      "region": "LATAM",
+      "source_order_id": "LA-0010",
+      "sku": "L-10",
+      "quantity": 5,
+      "revenue_usd": 225.29,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "LATAM-LA-0011",
+      "region": "LATAM",
+      "source_order_id": "LA-0011",
+      "sku": "L-11",
+      "quantity": 4,
+      "revenue_usd": 184.81,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "LATAM-LA-0012",
+      "region": "LATAM",
+      "source_order_id": "LA-0012",
+      "sku": "L-12",
+      "quantity": 5,
+      "revenue_usd": 169.1,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "LATAM-LA-0013",
+      "region": "LATAM",
+      "source_order_id": "LA-0013",
+      "sku": "L-13",
+      "quantity": 5,
+      "revenue_usd": 175.49,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "LATAM-LA-0014",
+      "region": "LATAM",
+      "source_order_id": "LA-0014",
+      "sku": "L-0",
+      "quantity": 2,
+      "revenue_usd": 109.85,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "LATAM-LA-0015",
+      "region": "LATAM",
+      "source_order_id": "LA-0015",
+      "sku": "L-1",
+      "quantity": 4,
+      "revenue_usd": 141.5,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "LATAM-LA-0016",
+      "region": "LATAM",
+      "source_order_id": "LA-0016",
+      "sku": "L-2",
+      "quantity": 2,
+      "revenue_usd": 122.67,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "LATAM-LA-0017",
+      "region": "LATAM",
+      "source_order_id": "LA-0017",
+      "sku": "L-3",
+      "quantity": 3,
+      "revenue_usd": 169.21,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "LATAM-LA-0018",
+      "region": "LATAM",
+      "source_order_id": "LA-0018",
+      "sku": "L-4",
+      "quantity": 5,
+      "revenue_usd": 188.37,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "LATAM-LA-0019",
+      "region": "LATAM",
+      "source_order_id": "LA-0019",
+      "sku": "L-5",
+      "quantity": 2,
+      "revenue_usd": 47.38,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "LATAM-LA-0020",
+      "region": "LATAM",
+      "source_order_id": "LA-0020",
+      "sku": "L-6",
+      "quantity": 1,
+      "revenue_usd": 52.92,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "LATAM-LA-0021",
+      "region": "LATAM",
+      "source_order_id": "LA-0021",
+      "sku": "L-7",
+      "quantity": 2,
+      "revenue_usd": 46.99,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "LATAM-LA-0022",
+      "region": "LATAM",
+      "source_order_id": "LA-0022",
+      "sku": "L-8",
+      "quantity": 3,
+      "revenue_usd": 194.63,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "LATAM-LA-0023",
+      "region": "LATAM",
+      "source_order_id": "LA-0023",
+      "sku": "L-9",
+      "quantity": 1,
+      "revenue_usd": 14.62,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "LATAM-LA-0024",
+      "region": "LATAM",
+      "source_order_id": "LA-0024",
+      "sku": "L-10",
+      "quantity": 2,
+      "revenue_usd": 61.82,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "LATAM-LA-0025",
+      "region": "LATAM",
+      "source_order_id": "LA-0025",
+      "sku": "L-11",
+      "quantity": 2,
+      "revenue_usd": 104.9,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "LATAM-LA-0026",
+      "region": "LATAM",
+      "source_order_id": "LA-0026",
+      "sku": "L-12",
+      "quantity": 1,
+      "revenue_usd": 33.03,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "LATAM-LA-0027",
+      "region": "LATAM",
+      "source_order_id": "LA-0027",
+      "sku": "L-13",
+      "quantity": 3,
+      "revenue_usd": 124.62,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "LATAM-LA-0028",
+      "region": "LATAM",
+      "source_order_id": "LA-0028",
+      "sku": "L-0",
+      "quantity": 4,
+      "revenue_usd": 38.19,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "LATAM-LA-0029",
+      "region": "LATAM",
+      "source_order_id": "LA-0029",
+      "sku": "L-1",
+      "quantity": 4,
+      "revenue_usd": 125.36,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "LATAM-LA-0030",
+      "region": "LATAM",
+      "source_order_id": "LA-0030",
+      "sku": "L-2",
+      "quantity": 5,
+      "revenue_usd": 342.04,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "LATAM-LA-0031",
+      "region": "LATAM",
+      "source_order_id": "LA-0031",
+      "sku": "L-3",
+      "quantity": 1,
+      "revenue_usd": 62.46,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "LATAM-LA-0032",
+      "region": "LATAM",
+      "source_order_id": "LA-0032",
+      "sku": "L-4",
+      "quantity": 5,
+      "revenue_usd": 153.67,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "LATAM-LA-0033",
+      "region": "LATAM",
+      "source_order_id": "LA-0033",
+      "sku": "L-5",
+      "quantity": 1,
+      "revenue_usd": 68.19,
+      "order_date_iso": "2024-10-06"
+    },
+    {
+      "global_order_id": "LATAM-LA-0034",
+      "region": "LATAM",
+      "source_order_id": "LA-0034",
+      "sku": "L-6",
+      "quantity": 3,
+      "revenue_usd": 166.75,
+      "order_date_iso": "2024-11-07"
+    },
+    {
+      "global_order_id": "LATAM-LA-0035",
+      "region": "LATAM",
+      "source_order_id": "LA-0035",
+      "sku": "L-7",
+      "quantity": 4,
+      "revenue_usd": 164.98,
+      "order_date_iso": "2024-12-08"
+    },
+    {
+      "global_order_id": "LATAM-LA-0036",
+      "region": "LATAM",
+      "source_order_id": "LA-0036",
+      "sku": "L-8",
+      "quantity": 5,
+      "revenue_usd": 293.35,
+      "order_date_iso": "2024-01-09"
+    },
+    {
+      "global_order_id": "LATAM-LA-0037",
+      "region": "LATAM",
+      "source_order_id": "LA-0037",
+      "sku": "L-9",
+      "quantity": 2,
+      "revenue_usd": 75.83,
+      "order_date_iso": "2024-02-10"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0001",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0001",
+      "sku": "M-1",
+      "quantity": 4,
+      "revenue_usd": 312.88,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0002",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0002",
+      "sku": "M-2",
+      "quantity": 3,
+      "revenue_usd": 91.98,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0003",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0003",
+      "sku": "M-3",
+      "quantity": 4,
+      "revenue_usd": 621.72,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0004",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0004",
+      "sku": "M-4",
+      "quantity": 1,
+      "revenue_usd": 166.22,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0005",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0005",
+      "sku": "M-5",
+      "quantity": 2,
+      "revenue_usd": 377.8,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0006",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0006",
+      "sku": "M-6",
+      "quantity": 1,
+      "revenue_usd": 216.24,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0007",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0007",
+      "sku": "M-7",
+      "quantity": 1,
+      "revenue_usd": 201.85,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0008",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0008",
+      "sku": "M-8",
+      "quantity": 1,
+      "revenue_usd": 41.37,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0009",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0009",
+      "sku": "M-9",
+      "quantity": 4,
+      "revenue_usd": 434.32,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0010",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0010",
+      "sku": "M-10",
+      "quantity": 3,
+      "revenue_usd": 181.32,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0011",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0011",
+      "sku": "M-0",
+      "quantity": 2,
+      "revenue_usd": 197.86,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0012",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0012",
+      "sku": "M-1",
+      "quantity": 1,
+      "revenue_usd": 113.67,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0013",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0013",
+      "sku": "M-2",
+      "quantity": 4,
+      "revenue_usd": 363.24,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0014",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0014",
+      "sku": "M-3",
+      "quantity": 4,
+      "revenue_usd": 317.04,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0015",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0015",
+      "sku": "M-4",
+      "quantity": 1,
+      "revenue_usd": 74.19,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0016",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0016",
+      "sku": "M-5",
+      "quantity": 1,
+      "revenue_usd": 116.71,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0017",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0017",
+      "sku": "M-6",
+      "quantity": 1,
+      "revenue_usd": 171.06,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0018",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0018",
+      "sku": "M-7",
+      "quantity": 3,
+      "revenue_usd": 659.94,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0019",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0019",
+      "sku": "M-8",
+      "quantity": 1,
+      "revenue_usd": 68.72,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0020",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0020",
+      "sku": "M-9",
+      "quantity": 1,
+      "revenue_usd": 177.34,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0021",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0021",
+      "sku": "M-10",
+      "quantity": 1,
+      "revenue_usd": 152.09,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0022",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0022",
+      "sku": "M-0",
+      "quantity": 2,
+      "revenue_usd": 420.34,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0023",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0023",
+      "sku": "M-1",
+      "quantity": 2,
+      "revenue_usd": 377.3,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0024",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0024",
+      "sku": "M-2",
+      "quantity": 1,
+      "revenue_usd": 71.52,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0025",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0025",
+      "sku": "M-3",
+      "quantity": 1,
+      "revenue_usd": 117.34,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0026",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0026",
+      "sku": "M-4",
+      "quantity": 2,
+      "revenue_usd": 269.94,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0027",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0027",
+      "sku": "M-5",
+      "quantity": 3,
+      "revenue_usd": 347.04,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0028",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0028",
+      "sku": "M-6",
+      "quantity": 1,
+      "revenue_usd": 174.55,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0029",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0029",
+      "sku": "M-7",
+      "quantity": 1,
+      "revenue_usd": 57.72,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0030",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0030",
+      "sku": "M-8",
+      "quantity": 2,
+      "revenue_usd": 353.34,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0031",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0031",
+      "sku": "M-9",
+      "quantity": 1,
+      "revenue_usd": 213.12,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0032",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0032",
+      "sku": "M-10",
+      "quantity": 1,
+      "revenue_usd": 137.84,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0033",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0033",
+      "sku": "M-0",
+      "quantity": 4,
+      "revenue_usd": 824.52,
+      "order_date_iso": "2024-10-06"
+    },
+    {
+      "global_order_id": "MIDDLE_EAST-ME-0034",
+      "region": "MIDDLE_EAST",
+      "source_order_id": "ME-0034",
+      "sku": "M-1",
+      "quantity": 2,
+      "revenue_usd": 204.7,
+      "order_date_iso": "2024-11-07"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0001",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0001",
+      "sku": "SKU-001",
+      "quantity": 2,
+      "revenue_usd": 29.5,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0002",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0002",
+      "sku": "SKU-002",
+      "quantity": 4,
+      "revenue_usd": 226.12,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0003",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0003",
+      "sku": "SKU-003",
+      "quantity": 3,
+      "revenue_usd": 449.79,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0004",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0004",
+      "sku": "SKU-004",
+      "quantity": 6,
+      "revenue_usd": 159.12,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0005",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0005",
+      "sku": "SKU-005",
+      "quantity": 5,
+      "revenue_usd": 80.2,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0006",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0006",
+      "sku": "SKU-006",
+      "quantity": 1,
+      "revenue_usd": 51.54,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0007",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0007",
+      "sku": "SKU-007",
+      "quantity": 5,
+      "revenue_usd": 621.9,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0008",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0008",
+      "sku": "SKU-008",
+      "quantity": 5,
+      "revenue_usd": 238.9,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0009",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0009",
+      "sku": "SKU-009",
+      "quantity": 5,
+      "revenue_usd": 448.55,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0010",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0010",
+      "sku": "SKU-010",
+      "quantity": 4,
+      "revenue_usd": 487.84,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0011",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0011",
+      "sku": "SKU-011",
+      "quantity": 1,
+      "revenue_usd": 154.17,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0012",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0012",
+      "sku": "SKU-000",
+      "quantity": 2,
+      "revenue_usd": 285.3,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0013",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0013",
+      "sku": "SKU-001",
+      "quantity": 3,
+      "revenue_usd": 188.4,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0014",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0014",
+      "sku": "SKU-002",
+      "quantity": 2,
+      "revenue_usd": 383.74,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0015",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0015",
+      "sku": "SKU-003",
+      "quantity": 3,
+      "revenue_usd": 88.26,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0016",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0016",
+      "sku": "SKU-004",
+      "quantity": 4,
+      "revenue_usd": 113.52,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0017",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0017",
+      "sku": "SKU-005",
+      "quantity": 3,
+      "revenue_usd": 374.13,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0018",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0018",
+      "sku": "SKU-006",
+      "quantity": 1,
+      "revenue_usd": 148.65,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0019",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0019",
+      "sku": "SKU-007",
+      "quantity": 5,
+      "revenue_usd": 168.6,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0020",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0020",
+      "sku": "SKU-008",
+      "quantity": 4,
+      "revenue_usd": 99.88,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0021",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0021",
+      "sku": "SKU-009",
+      "quantity": 3,
+      "revenue_usd": 502.77,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0022",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0022",
+      "sku": "SKU-010",
+      "quantity": 5,
+      "revenue_usd": 891.2,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0023",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0023",
+      "sku": "SKU-011",
+      "quantity": 3,
+      "revenue_usd": 359.1,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0024",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0024",
+      "sku": "SKU-000",
+      "quantity": 1,
+      "revenue_usd": 18.71,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0025",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0025",
+      "sku": "SKU-001",
+      "quantity": 2,
+      "revenue_usd": 313.76,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0026",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0026",
+      "sku": "SKU-002",
+      "quantity": 1,
+      "revenue_usd": 172.51,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0027",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0027",
+      "sku": "SKU-003",
+      "quantity": 1,
+      "revenue_usd": 82.22,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0028",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0028",
+      "sku": "SKU-004",
+      "quantity": 4,
+      "revenue_usd": 523.12,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0029",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0029",
+      "sku": "SKU-005",
+      "quantity": 3,
+      "revenue_usd": 122.7,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0030",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0030",
+      "sku": "SKU-006",
+      "quantity": 3,
+      "revenue_usd": 149.43,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0031",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0031",
+      "sku": "SKU-007",
+      "quantity": 3,
+      "revenue_usd": 430.05,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0032",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0032",
+      "sku": "SKU-008",
+      "quantity": 1,
+      "revenue_usd": 125.73,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0033",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0033",
+      "sku": "SKU-009",
+      "quantity": 2,
+      "revenue_usd": 222.98,
+      "order_date_iso": "2024-10-06"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0034",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0034",
+      "sku": "SKU-010",
+      "quantity": 2,
+      "revenue_usd": 82.1,
+      "order_date_iso": "2024-11-07"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0035",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0035",
+      "sku": "SKU-011",
+      "quantity": 4,
+      "revenue_usd": 245.16,
+      "order_date_iso": "2024-12-08"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0036",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0036",
+      "sku": "SKU-000",
+      "quantity": 5,
+      "revenue_usd": 258.65,
+      "order_date_iso": "2024-01-09"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0037",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0037",
+      "sku": "SKU-001",
+      "quantity": 3,
+      "revenue_usd": 510.42,
+      "order_date_iso": "2024-02-10"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0038",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0038",
+      "sku": "SKU-002",
+      "quantity": 1,
+      "revenue_usd": 53.52,
+      "order_date_iso": "2024-03-11"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0039",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0039",
+      "sku": "SKU-003",
+      "quantity": 1,
+      "revenue_usd": 162.96,
+      "order_date_iso": "2024-04-12"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0040",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0040",
+      "sku": "SKU-004",
+      "quantity": 4,
+      "revenue_usd": 243.48,
+      "order_date_iso": "2024-05-13"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0041",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0041",
+      "sku": "SKU-005",
+      "quantity": 2,
+      "revenue_usd": 367.0,
+      "order_date_iso": "2024-06-14"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0042",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0042",
+      "sku": "SKU-006",
+      "quantity": 5,
+      "revenue_usd": 882.55,
+      "order_date_iso": "2024-07-15"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0043",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0043",
+      "sku": "SKU-007",
+      "quantity": 3,
+      "revenue_usd": 151.2,
+      "order_date_iso": "2024-08-16"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0044",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0044",
+      "sku": "SKU-008",
+      "quantity": 4,
+      "revenue_usd": 340.68,
+      "order_date_iso": "2024-09-17"
+    },
+    {
+      "global_order_id": "NA_EAST-NE-0045",
+      "region": "NA_EAST",
+      "source_order_id": "NE-0045",
+      "sku": "SKU-009",
+      "quantity": 4,
+      "revenue_usd": 148.6,
+      "order_date_iso": "2024-10-18"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0001",
+      "region": "NA_WEST",
+      "source_order_id": "NW0001",
+      "sku": "P-101",
+      "quantity": 2,
+      "revenue_usd": 111.38,
+      "order_date_iso": "2024-04-02"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0002",
+      "region": "NA_WEST",
+      "source_order_id": "NW0002",
+      "sku": "P-102",
+      "quantity": 3,
+      "revenue_usd": 414.78,
+      "order_date_iso": "2024-05-03"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0003",
+      "region": "NA_WEST",
+      "source_order_id": "NW0003",
+      "sku": "P-103",
+      "quantity": 4,
+      "revenue_usd": 652.56,
+      "order_date_iso": "2024-06-04"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0004",
+      "region": "NA_WEST",
+      "source_order_id": "NW0004",
+      "sku": "P-104",
+      "quantity": 4,
+      "revenue_usd": 298.92,
+      "order_date_iso": "2024-07-05"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0005",
+      "region": "NA_WEST",
+      "source_order_id": "NW0005",
+      "sku": "P-105",
+      "quantity": 2,
+      "revenue_usd": 198.14,
+      "order_date_iso": "2024-08-06"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0006",
+      "region": "NA_WEST",
+      "source_order_id": "NW0006",
+      "sku": "P-106",
+      "quantity": 1,
+      "revenue_usd": 139.7,
+      "order_date_iso": "2024-09-07"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0007",
+      "region": "NA_WEST",
+      "source_order_id": "NW0007",
+      "sku": "P-107",
+      "quantity": 1,
+      "revenue_usd": 40.22,
+      "order_date_iso": "2024-10-08"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0008",
+      "region": "NA_WEST",
+      "source_order_id": "NW0008",
+      "sku": "P-108",
+      "quantity": 2,
+      "revenue_usd": 291.38,
+      "order_date_iso": "2024-11-09"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0009",
+      "region": "NA_WEST",
+      "source_order_id": "NW0009",
+      "sku": "P-109",
+      "quantity": 4,
+      "revenue_usd": 453.64,
+      "order_date_iso": "2024-12-10"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0010",
+      "region": "NA_WEST",
+      "source_order_id": "NW0010",
+      "sku": "P-110",
+      "quantity": 4,
+      "revenue_usd": 311.88,
+      "order_date_iso": "2024-03-11"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0011",
+      "region": "NA_WEST",
+      "source_order_id": "NW0011",
+      "sku": "P-111",
+      "quantity": 4,
+      "revenue_usd": 409.2,
+      "order_date_iso": "2024-04-12"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0012",
+      "region": "NA_WEST",
+      "source_order_id": "NW0012",
+      "sku": "P-112",
+      "quantity": 1,
+      "revenue_usd": 127.25,
+      "order_date_iso": "2024-05-13"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0013",
+      "region": "NA_WEST",
+      "source_order_id": "NW0013",
+      "sku": "P-113",
+      "quantity": 1,
+      "revenue_usd": 127.48,
+      "order_date_iso": "2024-06-14"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0014",
+      "region": "NA_WEST",
+      "source_order_id": "NW0014",
+      "sku": "P-114",
+      "quantity": 3,
+      "revenue_usd": 425.46,
+      "order_date_iso": "2024-07-15"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0015",
+      "region": "NA_WEST",
+      "source_order_id": "NW0015",
+      "sku": "P-115",
+      "quantity": 3,
+      "revenue_usd": 100.23,
+      "order_date_iso": "2024-08-16"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0016",
+      "region": "NA_WEST",
+      "source_order_id": "NW0016",
+      "sku": "P-116",
+      "quantity": 4,
+      "revenue_usd": 164.4,
+      "order_date_iso": "2024-09-17"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0017",
+      "region": "NA_WEST",
+      "source_order_id": "NW0017",
+      "sku": "P-117",
+      "quantity": 1,
+      "revenue_usd": 172.38,
+      "order_date_iso": "2024-10-18"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0018",
+      "region": "NA_WEST",
+      "source_order_id": "NW0018",
+      "sku": "P-118",
+      "quantity": 3,
+      "revenue_usd": 526.08,
+      "order_date_iso": "2024-11-19"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0019",
+      "region": "NA_WEST",
+      "source_order_id": "NW0019",
+      "sku": "P-119",
+      "quantity": 2,
+      "revenue_usd": 197.54,
+      "order_date_iso": "2024-12-20"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0020",
+      "region": "NA_WEST",
+      "source_order_id": "NW0020",
+      "sku": "P-120",
+      "quantity": 1,
+      "revenue_usd": 158.64,
+      "order_date_iso": "2024-03-21"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0021",
+      "region": "NA_WEST",
+      "source_order_id": "NW0021",
+      "sku": "P-121",
+      "quantity": 3,
+      "revenue_usd": 461.64,
+      "order_date_iso": "2024-04-22"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0022",
+      "region": "NA_WEST",
+      "source_order_id": "NW0022",
+      "sku": "P-122",
+      "quantity": 2,
+      "revenue_usd": 80.44,
+      "order_date_iso": "2024-05-23"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0023",
+      "region": "NA_WEST",
+      "source_order_id": "NW0023",
+      "sku": "P-123",
+      "quantity": 2,
+      "revenue_usd": 208.0,
+      "order_date_iso": "2024-06-24"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0024",
+      "region": "NA_WEST",
+      "source_order_id": "NW0024",
+      "sku": "P-124",
+      "quantity": 1,
+      "revenue_usd": 113.83,
+      "order_date_iso": "2024-07-25"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0025",
+      "region": "NA_WEST",
+      "source_order_id": "NW0025",
+      "sku": "P-125",
+      "quantity": 4,
+      "revenue_usd": 72.84,
+      "order_date_iso": "2024-08-01"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0026",
+      "region": "NA_WEST",
+      "source_order_id": "NW0026",
+      "sku": "P-126",
+      "quantity": 3,
+      "revenue_usd": 479.97,
+      "order_date_iso": "2024-09-02"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0027",
+      "region": "NA_WEST",
+      "source_order_id": "NW0027",
+      "sku": "P-127",
+      "quantity": 3,
+      "revenue_usd": 163.53,
+      "order_date_iso": "2024-10-03"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0028",
+      "region": "NA_WEST",
+      "source_order_id": "NW0028",
+      "sku": "P-128",
+      "quantity": 2,
+      "revenue_usd": 319.74,
+      "order_date_iso": "2024-11-04"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0029",
+      "region": "NA_WEST",
+      "source_order_id": "NW0029",
+      "sku": "P-129",
+      "quantity": 1,
+      "revenue_usd": 29.13,
+      "order_date_iso": "2024-12-05"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0030",
+      "region": "NA_WEST",
+      "source_order_id": "NW0030",
+      "sku": "P-130",
+      "quantity": 4,
+      "revenue_usd": 598.56,
+      "order_date_iso": "2024-03-06"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0031",
+      "region": "NA_WEST",
+      "source_order_id": "NW0031",
+      "sku": "P-131",
+      "quantity": 2,
+      "revenue_usd": 72.36,
+      "order_date_iso": "2024-04-07"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0032",
+      "region": "NA_WEST",
+      "source_order_id": "NW0032",
+      "sku": "P-132",
+      "quantity": 4,
+      "revenue_usd": 684.92,
+      "order_date_iso": "2024-05-08"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0033",
+      "region": "NA_WEST",
+      "source_order_id": "NW0033",
+      "sku": "P-133",
+      "quantity": 2,
+      "revenue_usd": 117.46,
+      "order_date_iso": "2024-06-09"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0034",
+      "region": "NA_WEST",
+      "source_order_id": "NW0034",
+      "sku": "P-134",
+      "quantity": 4,
+      "revenue_usd": 696.48,
+      "order_date_iso": "2024-07-10"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0035",
+      "region": "NA_WEST",
+      "source_order_id": "NW0035",
+      "sku": "P-135",
+      "quantity": 2,
+      "revenue_usd": 265.28,
+      "order_date_iso": "2024-08-11"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0036",
+      "region": "NA_WEST",
+      "source_order_id": "NW0036",
+      "sku": "P-136",
+      "quantity": 4,
+      "revenue_usd": 716.8,
+      "order_date_iso": "2024-09-12"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0037",
+      "region": "NA_WEST",
+      "source_order_id": "NW0037",
+      "sku": "P-137",
+      "quantity": 3,
+      "revenue_usd": 261.87,
+      "order_date_iso": "2024-10-13"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0038",
+      "region": "NA_WEST",
+      "source_order_id": "NW0038",
+      "sku": "P-138",
+      "quantity": 4,
+      "revenue_usd": 139.88,
+      "order_date_iso": "2024-11-14"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0039",
+      "region": "NA_WEST",
+      "source_order_id": "NW0039",
+      "sku": "P-139",
+      "quantity": 2,
+      "revenue_usd": 51.12,
+      "order_date_iso": "2024-12-15"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0040",
+      "region": "NA_WEST",
+      "source_order_id": "NW0040",
+      "sku": "P-140",
+      "quantity": 1,
+      "revenue_usd": 112.07,
+      "order_date_iso": "2024-03-16"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0041",
+      "region": "NA_WEST",
+      "source_order_id": "NW0041",
+      "sku": "P-141",
+      "quantity": 2,
+      "revenue_usd": 224.18,
+      "order_date_iso": "2024-04-17"
+    },
+    {
+      "global_order_id": "NA_WEST-NW0042",
+      "region": "NA_WEST",
+      "source_order_id": "NW0042",
+      "sku": "P-142",
+      "quantity": 1,
+      "revenue_usd": 26.71,
+      "order_date_iso": "2024-05-18"
+    },
+    {
+      "global_order_id": "UK-UK-0001",
+      "region": "UK",
+      "source_order_id": "UK-0001",
+      "sku": "ITM-1",
+      "quantity": 3,
+      "revenue_usd": 272.19,
+      "order_date_iso": "2024-02-02"
+    },
+    {
+      "global_order_id": "UK-UK-0002",
+      "region": "UK",
+      "source_order_id": "UK-0002",
+      "sku": "ITM-2",
+      "quantity": 1,
+      "revenue_usd": 43.24,
+      "order_date_iso": "2024-03-03"
+    },
+    {
+      "global_order_id": "UK-UK-0003",
+      "region": "UK",
+      "source_order_id": "UK-0003",
+      "sku": "ITM-3",
+      "quantity": 1,
+      "revenue_usd": 86.04,
+      "order_date_iso": "2024-04-04"
+    },
+    {
+      "global_order_id": "UK-UK-0004",
+      "region": "UK",
+      "source_order_id": "UK-0004",
+      "sku": "ITM-4",
+      "quantity": 2,
+      "revenue_usd": 126.87,
+      "order_date_iso": "2024-05-05"
+    },
+    {
+      "global_order_id": "UK-UK-0005",
+      "region": "UK",
+      "source_order_id": "UK-0005",
+      "sku": "ITM-5",
+      "quantity": 1,
+      "revenue_usd": 16.22,
+      "order_date_iso": "2024-06-06"
+    },
+    {
+      "global_order_id": "UK-UK-0006",
+      "region": "UK",
+      "source_order_id": "UK-0006",
+      "sku": "ITM-6",
+      "quantity": 3,
+      "revenue_usd": 361.45,
+      "order_date_iso": "2024-07-07"
+    },
+    {
+      "global_order_id": "UK-UK-0007",
+      "region": "UK",
+      "source_order_id": "UK-0007",
+      "sku": "ITM-7",
+      "quantity": 1,
+      "revenue_usd": 22.96,
+      "order_date_iso": "2024-08-08"
+    },
+    {
+      "global_order_id": "UK-UK-0008",
+      "region": "UK",
+      "source_order_id": "UK-0008",
+      "sku": "ITM-8",
+      "quantity": 1,
+      "revenue_usd": 68.57,
+      "order_date_iso": "2024-09-09"
+    },
+    {
+      "global_order_id": "UK-UK-0009",
+      "region": "UK",
+      "source_order_id": "UK-0009",
+      "sku": "ITM-9",
+      "quantity": 1,
+      "revenue_usd": 113.61,
+      "order_date_iso": "2024-10-10"
+    },
+    {
+      "global_order_id": "UK-UK-0010",
+      "region": "UK",
+      "source_order_id": "UK-0010",
+      "sku": "ITM-10",
+      "quantity": 1,
+      "revenue_usd": 107.92,
+      "order_date_iso": "2024-11-11"
+    },
+    {
+      "global_order_id": "UK-UK-0011",
+      "region": "UK",
+      "source_order_id": "UK-0011",
+      "sku": "ITM-11",
+      "quantity": 2,
+      "revenue_usd": 90.55,
+      "order_date_iso": "2024-12-12"
+    },
+    {
+      "global_order_id": "UK-UK-0012",
+      "region": "UK",
+      "source_order_id": "UK-0012",
+      "sku": "ITM-12",
+      "quantity": 2,
+      "revenue_usd": 206.25,
+      "order_date_iso": "2024-01-13"
+    },
+    {
+      "global_order_id": "UK-UK-0013",
+      "region": "UK",
+      "source_order_id": "UK-0013",
+      "sku": "ITM-13",
+      "quantity": 3,
+      "revenue_usd": 141.39,
+      "order_date_iso": "2024-02-14"
+    },
+    {
+      "global_order_id": "UK-UK-0014",
+      "region": "UK",
+      "source_order_id": "UK-0014",
+      "sku": "ITM-14",
+      "quantity": 3,
+      "revenue_usd": 212.98,
+      "order_date_iso": "2024-03-15"
+    },
+    {
+      "global_order_id": "UK-UK-0015",
+      "region": "UK",
+      "source_order_id": "UK-0015",
+      "sku": "ITM-15",
+      "quantity": 3,
+      "revenue_usd": 304.11,
+      "order_date_iso": "2024-04-16"
+    },
+    {
+      "global_order_id": "UK-UK-0016",
+      "region": "UK",
+      "source_order_id": "UK-0016",
+      "sku": "ITM-16",
+      "quantity": 2,
+      "revenue_usd": 226.92,
+      "order_date_iso": "2024-05-17"
+    },
+    {
+      "global_order_id": "UK-UK-0017",
+      "region": "UK",
+      "source_order_id": "UK-0017",
+      "sku": "ITM-17",
+      "quantity": 1,
+      "revenue_usd": 114.21,
+      "order_date_iso": "2024-06-18"
+    },
+    {
+      "global_order_id": "UK-UK-0018",
+      "region": "UK",
+      "source_order_id": "UK-0018",
+      "sku": "ITM-18",
+      "quantity": 1,
+      "revenue_usd": 43.12,
+      "order_date_iso": "2024-07-19"
+    },
+    {
+      "global_order_id": "UK-UK-0019",
+      "region": "UK",
+      "source_order_id": "UK-0019",
+      "sku": "ITM-19",
+      "quantity": 1,
+      "revenue_usd": 93.5,
+      "order_date_iso": "2024-08-20"
+    },
+    {
+      "global_order_id": "UK-UK-0020",
+      "region": "UK",
+      "source_order_id": "UK-0020",
+      "sku": "ITM-0",
+      "quantity": 1,
+      "revenue_usd": 43.94,
+      "order_date_iso": "2024-09-21"
+    },
+    {
+      "global_order_id": "UK-UK-0021",
+      "region": "UK",
+      "source_order_id": "UK-0021",
+      "sku": "ITM-1",
+      "quantity": 3,
+      "revenue_usd": 112.32,
+      "order_date_iso": "2024-10-22"
+    },
+    {
+      "global_order_id": "UK-UK-0022",
+      "region": "UK",
+      "source_order_id": "UK-0022",
+      "sku": "ITM-2",
+      "quantity": 2,
+      "revenue_usd": 73.41,
+      "order_date_iso": "2024-11-23"
+    },
+    {
+      "global_order_id": "UK-UK-0023",
+      "region": "UK",
+      "source_order_id": "UK-0023",
+      "sku": "ITM-3",
+      "quantity": 3,
+      "revenue_usd": 315.43,
+      "order_date_iso": "2024-12-24"
+    },
+    {
+      "global_order_id": "UK-UK-0024",
+      "region": "UK",
+      "source_order_id": "UK-0024",
+      "sku": "ITM-4",
+      "quantity": 3,
+      "revenue_usd": 200.22,
+      "order_date_iso": "2024-01-25"
+    },
+    {
+      "global_order_id": "UK-UK-0025",
+      "region": "UK",
+      "source_order_id": "UK-0025",
+      "sku": "ITM-5",
+      "quantity": 1,
+      "revenue_usd": 24.97,
+      "order_date_iso": "2024-02-26"
+    },
+    {
+      "global_order_id": "UK-UK-0026",
+      "region": "UK",
+      "source_order_id": "UK-0026",
+      "sku": "ITM-6",
+      "quantity": 2,
+      "revenue_usd": 205.33,
+      "order_date_iso": "2024-03-27"
+    },
+    {
+      "global_order_id": "UK-UK-0027",
+      "region": "UK",
+      "source_order_id": "UK-0027",
+      "sku": "ITM-7",
+      "quantity": 1,
+      "revenue_usd": 15.61,
+      "order_date_iso": "2024-04-28"
+    },
+    {
+      "global_order_id": "UK-UK-0028",
+      "region": "UK",
+      "source_order_id": "UK-0028",
+      "sku": "ITM-8",
+      "quantity": 1,
+      "revenue_usd": 82.4,
+      "order_date_iso": "2024-05-01"
+    },
+    {
+      "global_order_id": "UK-UK-0029",
+      "region": "UK",
+      "source_order_id": "UK-0029",
+      "sku": "ITM-9",
+      "quantity": 2,
+      "revenue_usd": 64.54,
+      "order_date_iso": "2024-06-02"
+    },
+    {
+      "global_order_id": "UK-UK-0030",
+      "region": "UK",
+      "source_order_id": "UK-0030",
+      "sku": "ITM-10",
+      "quantity": 2,
+      "revenue_usd": 146.79,
+      "order_date_iso": "2024-07-03"
+    },
+    {
+      "global_order_id": "UK-UK-0031",
+      "region": "UK",
+      "source_order_id": "UK-0031",
+      "sku": "ITM-11",
+      "quantity": 2,
+      "revenue_usd": 148.74,
+      "order_date_iso": "2024-08-04"
+    },
+    {
+      "global_order_id": "UK-UK-0032",
+      "region": "UK",
+      "source_order_id": "UK-0032",
+      "sku": "ITM-12",
+      "quantity": 1,
+      "revenue_usd": 23.18,
+      "order_date_iso": "2024-09-05"
+    },
+    {
+      "global_order_id": "UK-UK-0033",
+      "region": "UK",
+      "source_order_id": "UK-0033",
+      "sku": "ITM-13",
+      "quantity": 3,
+      "revenue_usd": 331.58,
+      "order_date_iso": "2024-10-06"
+    },
+    {
+      "global_order_id": "UK-UK-0034",
+      "region": "UK",
+      "source_order_id": "UK-0034",
+      "sku": "ITM-14",
+      "quantity": 3,
+      "revenue_usd": 57.11,
+      "order_date_iso": "2024-11-07"
+    },
+    {
+      "global_order_id": "UK-UK-0035",
+      "region": "UK",
+      "source_order_id": "UK-0035",
+      "sku": "ITM-15",
+      "quantity": 2,
+      "revenue_usd": 153.29,
+      "order_date_iso": "2024-12-08"
+    },
+    {
+      "global_order_id": "UK-UK-0036",
+      "region": "UK",
+      "source_order_id": "UK-0036",
+      "sku": "ITM-16",
+      "quantity": 1,
+      "revenue_usd": 60.54,
+      "order_date_iso": "2024-01-09"
+    },
+    {
+      "global_order_id": "UK-UK-0037",
+      "region": "UK",
+      "source_order_id": "UK-0037",
+      "sku": "ITM-17",
+      "quantity": 1,
+      "revenue_usd": 47.74,
+      "order_date_iso": "2024-02-10"
+    },
+    {
+      "global_order_id": "UK-UK-0038",
+      "region": "UK",
+      "source_order_id": "UK-0038",
+      "sku": "ITM-18",
+      "quantity": 1,
+      "revenue_usd": 109.99,
+      "order_date_iso": "2024-03-11"
+    },
+    {
+      "global_order_id": "UK-UK-0039",
+      "region": "UK",
+      "source_order_id": "UK-0039",
+      "sku": "ITM-19",
+      "quantity": 1,
+      "revenue_usd": 87.13,
+      "order_date_iso": "2024-04-12"
+    },
+    {
+      "global_order_id": "UK-UK-0040",
+      "region": "UK",
+      "source_order_id": "UK-0040",
+      "sku": "ITM-0",
+      "quantity": 3,
+      "revenue_usd": 78.22,
+      "order_date_iso": "2024-05-13"
+    }
+  ],
+  "reconciliation": {
+    "total_consolidated_orders": 329,
+    "global_total_revenue_usd": 79923.33,
+    "all_regions_present": true,
+    "cross_region_duplicate_ids_checked": 0
+  }
+}

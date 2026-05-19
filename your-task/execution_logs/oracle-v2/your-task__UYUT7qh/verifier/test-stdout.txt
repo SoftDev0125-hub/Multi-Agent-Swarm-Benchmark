@@ -1,0 +1,11 @@
+region_NA_EAST: PASS (0.1)
+region_NA_WEST: PASS (0.1)
+region_EUROPE: PASS (0.1)
+region_UK: PASS (0.1)
+region_APAC: PASS (0.1)
+region_LATAM: PASS (0.1)
+region_MIDDLE_EAST: PASS (0.1)
+region_AFRICA: PASS (0.1)
+metadata_complete: PASS (0.1)
+reconciliation_totals: PASS (0.1)
+TOTAL REWARD: 1.0
